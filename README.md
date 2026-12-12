@@ -146,16 +146,16 @@ Regional-language phishing and social-engineering detection designed for India's
 <td width="50%" valign="top">
 
 <div align="center">
-<img src="./assets/project-avatars/vocarag.png" width="150" alt="VocaRAG avatar"/>
+<img src="./assets/project-avatars/sentinelx.png" width="150" alt="SentinelX avatar"/>
 
-### VOCARAG
+### SENTINELX
 
-<a href="https://github.com/ArnavSharma-IND/VocaRAG">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View VocaRAG repository"/>
+<a href="https://github.com/ArnavSharma-IND/SentinelX">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View SentinelX repository"/>
 </a>
 </div>
 
-Voice-enabled multilingual Retrieval-Augmented Generation, combining speech processing, retrieval, and grounded responses.
+A provenance-aware dual-channel AI cybersecurity framework for injection-resilient log analysis and evidence-grounded threat intelligence. It separates trusted structured telemetry from untrusted text, uses evidence retrieval and deterministic claim verification, and applies confidence-aware abstention.
 
 </td>
 </tr>
