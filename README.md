@@ -143,11 +143,6 @@ A modular deep-learning project exploring ICU deterioration analysis, temporal l
 
 Regional-language phishing and social-engineering detection designed for India's multilingual digital ecosystem.
 
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-<img src="./assets/project-avatars/sentinelx.png" width="150" alt="SentinelX avatar"/>
 
 ### SENTINELX
 
