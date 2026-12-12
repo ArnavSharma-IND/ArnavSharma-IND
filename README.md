@@ -152,8 +152,9 @@ Regional-language phishing and social-engineering detection designed for India's
 ### SENTINELX
 
 <a href="https://github.com/ArnavSharma-IND/SentinelX">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View SentinelX repository"/>
-</a>
+<img src="./assets/project-avatars/sentinelx.png"
+     width="150"
+     alt="SentinelX avatar"/>
 </div>
 
 A provenance-aware dual-channel AI cybersecurity framework for injection-resilient log analysis and evidence-grounded threat intelligence, featuring deterministic claim verification and confidence-aware abstention.
