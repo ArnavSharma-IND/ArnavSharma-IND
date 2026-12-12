@@ -152,7 +152,7 @@ Regional-language phishing and social-engineering detection designed for India's
 ### SENTINELX
 
 <a href="https://github.com/ArnavSharma-IND/SentinelX">
-<img src="./assets/project-avatars/sentinelx.png"
+<img src="./assets/project-avatars/sentinelX.png"
      width="150"
      alt="SentinelX avatar"/>
 </div>
