@@ -89,6 +89,7 @@ philosophy: "Learn. Build. Innovate."
 
 
 
+
 ## ◈ THE BUILD LAB
 
 **A selection of projects exploring AI, intelligent systems, security, and software engineering.**
@@ -155,7 +156,7 @@ Regional-language phishing and social-engineering detection designed for India's
 </a>
 </div>
 
-A provenance-aware dual-channel AI cybersecurity framework for injection-resilient log analysis and evidence-grounded threat intelligence. It separates trusted structured telemetry from untrusted text, uses evidence retrieval and deterministic claim verification, and applies confidence-aware abstention.
+A provenance-aware dual-channel AI cybersecurity framework for injection-resilient log analysis and evidence-grounded threat intelligence, featuring deterministic claim verification and confidence-aware abstention.
 
 </td>
 </tr>
