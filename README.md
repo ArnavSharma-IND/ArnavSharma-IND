@@ -87,9 +87,6 @@ philosophy: "Learn. Build. Innovate."
 
 ---
 
-
-
-
 ## ◈ THE BUILD LAB
 
 **A selection of projects exploring AI, intelligent systems, security, and software engineering.**
@@ -143,13 +140,17 @@ A modular deep-learning project exploring ICU deterioration analysis, temporal l
 
 Regional-language phishing and social-engineering detection designed for India's multilingual digital ecosystem.
 
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+<img src="./assets/project-avatars/sentinelX.png" width="150" alt="SentinelX avatar"/>
 
 ### SENTINELX
 
 <a href="https://github.com/ArnavSharma-IND/SentinelX">
-<img src="./assets/project-avatars/sentinelX.png"
-     width="150"
-     alt="SentinelX avatar"/>
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View SentinelX repository"/>
+</a>
 </div>
 
 A provenance-aware dual-channel AI cybersecurity framework for injection-resilient log analysis and evidence-grounded threat intelligence, featuring deterministic claim verification and confidence-aware abstention.
@@ -199,8 +200,8 @@ A regulatory surveillance system concept combining computer vision, OCR, rule-ba
 
 </div>
 
-
 ---
+
 
 ## ◈ ENGINEERING TOOLKIT
 
