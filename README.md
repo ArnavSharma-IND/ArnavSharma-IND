@@ -129,16 +129,16 @@ A modular deep-learning project exploring ICU deterioration analysis, temporal l
 <td width="50%" valign="top">
 
 <div align="center">
-<img src="./assets/project-avatars/regionalshield.png" width="150" alt="RegionalShield avatar"/>
+<img src="./assets/project-avatars/aegis.png" width="150" alt="AEGIS avatar"/>
 
-### REGIONALSHIELD AI
+### AEGIS
 
-<a href="https://github.com/ArnavSharma-IND/RegionalShield-AI">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View RegionalShield repository"/>
+<a href="https://github.com/ArnavSharma-IND/AEGIS-Autonomous-Agent-Security-Governance-Framework">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View AEGIS repository"/>
 </a>
 </div>
 
-Regional-language phishing and social-engineering detection designed for India's multilingual digital ecosystem.
+A framework-independent runtime assurance layer for autonomous AI agents, featuring centralized action authorization, provenance tracking, delegation governance, contextual enforcement, and independent execution verification.
 
 </td>
 <td width="50%" valign="top">
