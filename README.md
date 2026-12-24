@@ -87,11 +87,45 @@ philosophy: "Learn. Build. Innovate."
 
 ---
 
+
 ## ◈ THE BUILD LAB
 
 **A selection of projects exploring AI, intelligent systems, security, and software engineering.**
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+<img src="./assets/project-avatars/sentinelX.png" width="150" alt="SentinelX avatar"/>
+
+### SENTINELX
+
+<a href="https://github.com/ArnavSharma-IND/SentinelX">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View SentinelX repository"/>
+</a>
+</div>
+
+A provenance-aware dual-channel AI cybersecurity framework for injection-resilient log analysis and evidence-grounded threat intelligence, featuring deterministic claim verification and confidence-aware abstention.
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+<img src="./assets/project-avatars/aegis.png" width="150" alt="AEGIS avatar"/>
+
+### AEGIS
+
+<a href="https://github.com/ArnavSharma-IND/AEGIS-Autonomous-Agent-Security-Governance-Framework">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View AEGIS repository"/>
+</a>
+</div>
+
+A framework-independent runtime assurance layer for autonomous AI agents, featuring centralized action authorization, provenance tracking, delegation governance, contextual enforcement, and independent execution verification.
+
+</td>
+</tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -121,39 +155,6 @@ Runtime behavioral security for MCP-based AI agents, focused on detecting suspic
 </div>
 
 A modular deep-learning project exploring ICU deterioration analysis, temporal learning, and cross-hospital evaluation.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-<img src="./assets/project-avatars/aegis.png" width="150" alt="AEGIS avatar"/>
-
-### AEGIS
-
-<a href="https://github.com/ArnavSharma-IND/AEGIS-Autonomous-Agent-Security-Governance-Framework">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View AEGIS repository"/>
-</a>
-</div>
-
-A framework-independent runtime assurance layer for autonomous AI agents, featuring centralized action authorization, provenance tracking, delegation governance, contextual enforcement, and independent execution verification.
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-<img src="./assets/project-avatars/sentinelX.png" width="150" alt="SentinelX avatar"/>
-
-### SENTINELX
-
-<a href="https://github.com/ArnavSharma-IND/SentinelX">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View SentinelX repository"/>
-</a>
-</div>
-
-A provenance-aware dual-channel AI cybersecurity framework for injection-resilient log analysis and evidence-grounded threat intelligence, featuring deterministic claim verification and confidence-aware abstention.
 
 </td>
 </tr>
@@ -201,6 +202,7 @@ A regulatory surveillance system concept combining computer vision, OCR, rule-ba
 </div>
 
 ---
+
 
 
 ## ◈ ENGINEERING TOOLKIT
