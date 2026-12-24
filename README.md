@@ -88,6 +88,7 @@ philosophy: "Learn. Build. Innovate."
 ---
 
 
+
 ## ◈ THE BUILD LAB
 
 **A selection of projects exploring AI, intelligent systems, security, and software engineering.**
@@ -130,6 +131,21 @@ A framework-independent runtime assurance layer for autonomous AI agents, featur
 <td width="50%" valign="top">
 
 <div align="center">
+<img src="./assets/project-avatars/deployforge.png" width="150" alt="DeployForge avatar"/>
+
+### DEPLOYFORGE
+
+<a href="https://github.com/ArnavSharma-IND/DeployForge-An-Integrated-Framework-for-CI-CD-Automation-and-Infrastructure-Reliability">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View DeployForge repository"/>
+</a>
+</div>
+
+An integrated DevOps platform combining CI/CD automation, Docker, Kubernetes, infrastructure as code, observability, security scanning, and automated recovery, featuring an interactive 3D infrastructure dashboard.
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
 <img src="./assets/project-avatars/cerberus.png" width="150" alt="Cerberus avatar"/>
 
 ### CERBERUS
@@ -142,6 +158,9 @@ A framework-independent runtime assurance layer for autonomous AI agents, featur
 Runtime behavioral security for MCP-based AI agents, focused on detecting suspicious agent activity and enforcing security policies.
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 <div align="center">
@@ -157,9 +176,6 @@ Runtime behavioral security for MCP-based AI agents, focused on detecting suspic
 A modular deep-learning project exploring ICU deterioration analysis, temporal learning, and cross-hospital evaluation.
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" valign="top">
 
 <div align="center">
@@ -173,21 +189,6 @@ A modular deep-learning project exploring ICU deterioration analysis, temporal l
 </div>
 
 AI-assisted financial research that connects evidence, detects contradictions, and challenges investment theses.
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-<img src="./assets/project-avatars/pramaan.png" width="150" alt="Pramaan avatar"/>
-
-### PRAMAAN
-
-<a href="https://github.com/ArnavSharma-IND/Pramaan_v2.0">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View Pramaan repository"/>
-</a>
-</div>
-
-A regulatory surveillance system concept combining computer vision, OCR, rule-based validation, and evidence workflows.
 
 </td>
 </tr>
