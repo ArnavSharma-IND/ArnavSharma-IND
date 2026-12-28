@@ -89,6 +89,7 @@ philosophy: "Learn. Build. Innovate."
 
 
 
+
 ## ◈ THE BUILD LAB
 
 **A selection of projects exploring AI, intelligent systems, security, and software engineering.**
@@ -179,16 +180,16 @@ A modular deep-learning project exploring ICU deterioration analysis, temporal l
 <td width="50%" valign="top">
 
 <div align="center">
-<img src="./assets/project-avatars/signalforge.png" width="150" alt="SignalForge avatar"/>
+<img src="./assets/project-avatars/niyamsetu.png" width="150" alt="NiyamSetu avatar"/>
 
-### SIGNALFORGE
+### NIYAMSETU
 
-<a href="https://github.com/ArnavSharma-IND/SignalForge">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View SignalForge repository"/>
+<a href="https://github.com/ArnavSharma-IND/NiyamSetu-AI-Powered-FSSAI-Compliance-Navigator">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-18233D?style=for-the-badge&logo=github&logoColor=white" alt="View NiyamSetu repository"/>
 </a>
 </div>
 
-AI-assisted financial research that connects evidence, detects contradictions, and challenges investment theses.
+A voice-first FSSAI regulatory readiness navigator for small food businesses, featuring Hindi and English intake, document extraction, human-confirmed facts, deterministic rule evaluation, and evidence-backed readiness checklists.
 
 </td>
 </tr>
@@ -203,6 +204,7 @@ AI-assisted financial research that connects evidence, detects contradictions, a
 </div>
 
 ---
+
 
 
 
